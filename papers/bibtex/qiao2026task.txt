@@ -1,0 +1,7 @@
+@inproceedings{qiao2026task,
+  title={Task Recognition and Safety-Aware Planning for Long-Horizon Autonomous Surgery},
+  author={Qiao, Fan and Wei, Yanran and Guo, Meng and Li, Zhongkui},
+  booktitle={IEEE International Conference on Robotics and Biomimetics (ROBIO)},
+  address={Tengchong, China},
+  year={2026}
+}
