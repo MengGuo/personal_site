@@ -5,6 +5,8 @@
 
 == {{<span id="journal-papers">Journal Papers</span>}}
 ~~~
+. [https://ieeexplore.ieee.org/document/11851961 *Resilient Temporal Logic Task Planning for Resource-Constrained Multi-Robot Systems: A Hybrid Task Definition Paradigm*].\n
+Haopeng Wang, Yu Zhao, Meng Guo, Zhongkui Li. IEEE Transactions on Automation Science and Engineering (*TASE*), 2026. Early Access. [papers/bibtex/wang2026resilient.txt \[Bibtex\]]
 . [papers/pdf/tang2026push.pdf *PushAround: Collaborative Path Clearing via Physics-Informed Hybrid Search*].\n Zili Tang, Zongyuan Li, Zishao Qiao, Meng Guo. IEEE Robotics and Automation Letters (*RA-L*), 2026. To appear. [papers/bibtex/tang2026push.txt \[Bibtex\]] [papers/pdf/tang2026push.pdf \[PDF\]] [videos/tang2026push.mp4 \[Video\]]\n
 . [https://arxiv.org/abs/2608.16853 *FlexWorm: Primitive-augmented Hybrid Contact-motion Planning for Suction-based Multi-segment Deformable Robots*].\n Zili Tang, Tiecheng Guo, Qinyue Zhang, Meng Guo. IEEE Robotics and Automation Letters (*RA-L*), 2026. To appear. [papers/bibtex/tang2026flex.txt \[Bibtex\]] [https://arxiv.org/pdf/2608.16853 \[PDF\]] [videos/tang2026flex.mp4 \[Video\]]\n
 *Selected for presentation at ICRA2027*
@@ -81,6 +83,9 @@ Environment*]. \n Yuda Chen, Chenghan Wang, Meng Guo, Zhongkui Li. IEEE Robotics
 
 == {{<span id="conference-papers">Conference Papers</span>}}
 ~~~
+. *Task Recognition and Safety-Aware Planning for Long-Horizon Autonomous Surgery*.\n
+Fan Qiao, Yanran Wei, Meng Guo, Zhongkui Li. IEEE International Conference on Robotics and Biomimetics (*ROBIO*). Tengchong, China, 2026. [papers/bibtex/qiao2026task.txt \[Bibtex\]] [https://www.robio2026.org/ROBIO2026-Program.pdf\#page=29 \[Conference Program\]]\n
+*IEEE ROBIO 2026 大会最佳论文奖（全会唯一）*
 . [papers/pdf/guo2026action.pdf *Action ControlNet: A Lightweight Delay-Aware Adapter for Smooth Asynchronous Control in Vision-Language-Action Models*].\n
 Tiecheng Guo, Meng Guo. IEEE International Conference on Automation Science and Engineering (*CASE*). Shenyang, China, 2026. [papers/bibtex/guo2026action.txt \[Bibtex\]] [papers/pdf/guo2026action.pdf \[PDF\]]
 . [https://arxiv.org/pdf/2603.15108 *BodyGuards: Escorting by Multiple Robots in Unknown Environment under Limited Communication*].\n
@@ -182,68 +187,58 @@ Meng Guo, Karl H. Johansson and Dimos V. Dimarogonas. IEEE/RSJ International Con
 
 == {{<span id="patents">Patents</span>}}
 ~~~
+. [https://ips.lib.pku.edu.cn/SearchDetail/patent/CN122544799B *一种机器人运动规划的同伦感知安全走廊生成方法*]\n
+Z. Li, H. Dong, M. Guo. CN Patent ZL2026 1 1016244.8 (CN122544799B).
+. [https://ips.lib.pku.edu.cn/SearchDetail/patent/CN122345405B *一种路径规划方法、装置、设备以及存储介质*]\n
+M. Guo, Z. Li, Z. Tang, Z. Qiao. CN Patent ZL2026 1 0813985.2 (CN122345405B).
+. [https://ips.lib.pku.edu.cn/SearchDetail/patent/CN120542799B *一种在复杂不确定时序任务下的大规模多机器人协调方法*]\n
+M. Guo, Q. Luo, Y. Zhang, J. Wang, Z. Li. CN Patent ZL2025 1 0606600.0 (CN120542799B).
 . [https://ips.lib.pku.edu.cn/SearchDetail/patent/CN121783175B *一种人机协同工作系统、方法以及存储介质*]\n
 M. Guo, Z. Tian, Y. Bao, Z. Li. CN Patent ZL2026 1 0274811.3 (CN121783175B).
-. [https://patents.google.com/patent/CN121168954A/en *多机器人不确定性感知自适应动态任务规划方法及系统*]\n
-Z. Li, Q. Zhao, M. Guo, H. Du. CN Patent App. (CN121168954A).
 . [https://patents.google.com/patent/CN120773027B/en *一种动态环境下的多机器人协作方法、系统及电子设备*]\n
 M. Guo, J. Wei, J. Chen, Z. Li. CN Patent ZL2025 1 0858031.9 (CN120773027B).
-. [https://patents.google.com/patent/CN120760744A/en *一种多机器人协作任务的处理方法、系统及电子设备*]\n
-M. Guo, T. Guo, Z. Tang. CN Patent App. ZL2025 1 0833452.6 (CN120760744A).
-. [https://patents.google.com/patent/CN120335454B/en *多机协同任务规划方法、装置、电子设备及存储介质*]\n
-M. Guo, M. Lu, S. Wang. CN Patent ZL2025 1 0756565.0 (CN120335454B).
-. [https://patents.google.com/patent/CN120128902B/en *一种人机协同工作系统、方法、机器人和人端*]\n
-M. Guo, Y. Zhang, Z. Tian, J. Wei. CN Patent ZL2025 1 0606456.0 (CN120128902B).
-. [https://patents.google.com/patent/CN120542799A/en *一种在复杂不确定时序任务下的大规模多机器人协调方法*]\n
-M. Guo, Q. Luo, Y. Zhang, J. Wang, Z. Li. CN Patent App. ZL2025 1 0606600.0 (CN120542799A).
-. [https://patents.google.com/patent/CN120353256B/en *基于同伦感知的分布式模型预测控制无人集群导航方法*]\n
-Z. Li, H. Dong, M. Guo. CN Patent ZL2025 1 0543207.1 (CN120353256B).
 . [https://patents.google.com/patent/CN120066118B/en *执行多目标类型任务的多无人机目标分配和路径规划方法*]\n
 T. Zhang, Z. Yang, H. Wu, Y. Hu, M. Guo. CN Patent ZL2025 1 0144067.0 (CN120066118B).
-. [https://patents.google.com/patent/CN119958568A/en *一种多无人机面向多任务目标的协同规划装置*]\n
-T. Zhang, R. Liu, H. Wu, Q. Wang, M. Guo. CN Patent App. ZL2025 1 0122690.6 (CN119958568A).
+. [https://patents.google.com/patent/CN120335454B/en *多机协同任务规划方法、装置、电子设备及存储介质*]\n
+M. Guo, M. Lu, S. Wang. CN Patent ZL2025 1 0756565.0 (CN120335454B).
+. [https://patents.google.com/patent/CN120353256B/en *基于同伦感知的分布式模型预测控制无人集群导航方法*]\n
+Z. Li, H. Dong, M. Guo. CN Patent ZL2025 1 0543207.1 (CN120353256B).
+. [https://patents.google.com/patent/CN120128902B/en *一种人机协同工作系统、方法、机器人和人端*]\n
+M. Guo, Y. Zhang, Z. Tian, J. Wei. CN Patent ZL2025 1 0606456.0 (CN120128902B).
 . [https://patents.google.com/patent/CN118863438B/en *基于形式化方法的无人集群动态分配决策方法及系统*]\n
 Z. Li, Z. Liu, M. Guo, Q. Zhao. CN Patent ZL2024 1 0996049.0 (CN118863438B).
 . [https://patents.google.com/patent/CN118219280B/en *一种多机协同探索系统、方法、机器人和人端*]\n
 M. Guo, Y. Zhang, Z. Tian, J. Wei. CN Patent ZL2024 1 0642067.9 (CN118219280B).
 . [https://patents.google.com/patent/CN117931457B/en *基于形式化方法的集群协同任务最短时间决策方法及系统*]\n
 Z. Li, Z. Liu, M. Guo, Q. Zhao. CN Patent ZL2024 1 0326648.1 (CN117931457B).
-. [https://patents.google.com/patent/CN117492446A/en *一种基于组合混合优化的多智能体合作规划方法及系统*]\n
-M. Guo, Z. Tang, J. Chen. CN Patent App. ZL2023 1 1788538.9 (CN117492446A).
 . [https://patents.google.com/patent/CN115774455B/en *复杂障碍环境下避免死锁的分布式无人集群轨迹规划方法*]\n
 Z. Li, Y. Chen, C. Wang, M. Guo. CN Patent ZL2023 1 0102641.7 (CN115774455B).
-. [https://patents.google.com/patent/DE102019216229B4/en *Apparatus and method for controlling a robotic device*]\n
-M. Bürger, P. Schillinger, M. Guo. DE Patent DE102019216229B4 (B4).
+. [https://patents.google.com/patent/US12564946B2/en *Device and method for controlling a robot device*]\n
+M. Guo, M. Bürger. US Patent 12,564,946 (B2). [https://patents.google.com/patent/CN116079762B/en \[CN116079762B\]] [https://patents.google.com/patent/DE102021212494B4/en \[DE102021212494B4\]]
+. [https://patents.google.com/patent/DE102021211185B4/en *Device and method for controlling a robot*]\n
+A. Kupcsik, M. Guo. DE Patent DE102021211185B4 (B4). [https://patents.google.com/patent/JP7906183B2/en \[JP7906183B2\]] [https://patents.google.com/patent/US12629822B2/en \[US12629822B2\]]
 . [https://patents.google.com/patent/US12115667B2/en *Device and method for controlling a robotic device*]\n
-M. Guo. US Patent 12,115,667 (B2).
-. [https://patents.google.com/patent/US12208522B2/en *Method for controlling a robot and robot controller*]\n
-M. Guo, M. Bürger. US Patent 12,208,522 (B2).
+M. Guo. US Patent 12,115,667 (B2). [https://patents.google.com/patent/CN114516060B/en \[CN114516060B\]]
 . [https://patents.google.com/patent/US12078984B2/en *Safeguarding resources of physical entities in a shared environment*]\n
-M. Bürger, M. Guo. US Patent 12,078,984 (B2).
-. [https://patents.google.com/patent/US11498212B2/en *Method and system for robot manipulation planning*]\n
-A. Kupcsik, L. Rozo, M. Todescato, M. Spies, M. Giftthaler, M. Bürger, M. Guo, N. Waniek, P. Kesper, P. Schillinger. US Patent 11,498,212 (B2).
-. [https://patents.google.com/patent/DE102020212658A1/en *Apparatus and method for controlling a robotic device*]\n
-M. Bürger, M. Guo. DE Patent App. DE102020212658A1.
-. [https://patents.google.com/patent/JP2021066010A/en *Method and device for training operation skill of robot system*]\n
-M. Bürger, M. Guo. JP Patent App. JP2021066010A.
-. [https://patents.google.com/patent/DE102020214231A1/en *Method of controlling a robot device and robot controller*]\n
-P. Kesper, A. Kupcsik, L. Rozo, P. Schillinger, M. Guo. DE Patent App. DE102020214231A1.
-. [https://patents.google.com/patent/DE102021204697A1/en *Method of controlling a robotic device*]\n
-M. Bürger, A. Kupcsik, L. Rozo, N. Van Duijkeren, R. Krug, M. Guo. DE Patent App. DE102021204697A1.
-. [https://patents.google.com/patent/DE102021202340A1/en *Method of controlling a robot to pick and inspect an object and robot control device*]\n
-M. Guo. DE Patent App. DE102021202340A1.
+M. Bürger, M. Guo. US Patent 12,078,984 (B2). [https://patents.google.com/patent/EP3696744B1/en \[EP3696744B1\]] [https://patents.google.com/patent/CN113396367B/en \[CN113396367B\]]
+. [https://patents.google.com/patent/US12304087B2/en *Method and device for operating a machine*]\n
+A. Kupcsik, L. Rozo, M. Guo. US Patent 12,304,087 (B2). [https://patents.google.com/patent/CN113867137B/en \[CN113867137B\]]
+. [https://patents.google.com/patent/US11806872B2/en *Device and method for controlling a robotic device*]\n
+M. Guo, M. Bürger. US Patent 11,806,872 (B2). [https://patents.google.com/patent/CN114290323B/en \[CN114290323B\]] [https://patents.google.com/patent/JP7728139B2/en \[JP7728139B2\]]
+. [https://patents.google.com/patent/US12042938B2/en *Method for controlling a robotic device and robot control unit*]\n
+A. Kupcsik, L. Rozo, M. Guo, P. Kesper, P. Schillinger. US Patent 12,042,938 (B2). [https://patents.google.com/patent/CN114474106B/en \[CN114474106B\]]
+. [https://patents.google.com/patent/US11590651B2/en *Method and device for training manipulation skills of a robot system*]\n
+M. Bürger, M. Guo. US Patent 11,590,651 (B2). [https://patents.google.com/patent/CN112720453B/en \[CN112720453B\]] [https://patents.google.com/patent/JP7627103B2/en \[JP7627103B2\]] [https://patents.google.com/patent/DE102019216560B4/en \[DE102019216560B4\]]
+. [https://patents.google.com/patent/US12208522B2/en *Method for controlling a robot and robot controller*]\n
+M. Guo, M. Bürger. US Patent 12,208,522 (B2). [https://patents.google.com/patent/CN115605326B/en \[CN115605326B\]] [https://patents.google.com/patent/JP7387920B2/en \[JP7387920B2\]]
 . [https://patents.google.com/patent/DE102022203410B4/en *Method for controlling a robot device*]\n
 M. Spies, P. Schillinger, S. Alatartsev, M. Guo. DE Patent DE102022203410B4 (B4).
-. [https://patents.google.com/patent/DE102020208169A1/en *Method and device for operating a machine*]\n
-A. Kupcsik, L. Rozo, M. Guo. DE Patent App. DE102020208169A1.
 . [https://patents.google.com/patent/DE102019201045B4/en *Method, device and computer program for determining an action or trajectory of a robot*]\n
-M. Spies, P. Kesper, H. Becker, M. Todescato, N. Waniek, M. Guo. DE Patent DE102019201045B4 (B4).
-. [https://patents.google.com/patent/DE102021211185B4/en *Device and method for controlling a robot*]\n
-A. Kupcsik, M. Guo. DE Patent DE102021211185B4 (B4).
-. [https://patents.google.com/patent/DE102021212494A1/en *Apparatus and method for controlling a robotic device*]\n
-M. Bürger, M. Guo. DE Patent App. DE102021212494A1.
-. [https://patents.google.com/patent/DE102019207437A1/en *Method and device for planning an assembly process*]\n
-M. Vorderer, T. Betzitza, C. Koo, M. Guo. DE Patent App. DE102019207437A1.
-. [https://patents.google.com/patent/DE102019208921A1/en *Method and device for arranging process stations of a production facility*]\n
-M. Vorderer, T. Betzitza, C. Koo, M. Guo. DE Patent App. DE102019208921A1.
+M. Spies, P. Kesper, H. Becker, M. Todescato, N. Waniek, M. Guo. DE Patent DE102019201045B4 (B4). [https://patents.google.com/patent/CN111546327B/en \[CN111546327B\]]
+. [https://patents.google.com/patent/US11498212B2/en *Method and system for robot manipulation planning*]\n
+A. Kupcsik, L. Rozo, M. Todescato, M. Spies, M. Giftthaler, M. Bürger, M. Guo, N. Waniek, P. Kesper, P. Schillinger. US Patent 11,498,212 (B2). [https://patents.google.com/patent/CN112109079B/en \[CN112109079B\]] [https://patents.google.com/patent/EP3753684B1/en \[EP3753684B1\]]
+. [https://patents.google.com/patent/DE102021204697B4/en *Method of controlling a robotic device*]\n
+M. Bürger, A. Kupcsik, L. Rozo, N. Van Duijkeren, R. Krug, M. Guo. DE Patent DE102021204697B4 (B4).
+. [https://patents.google.com/patent/DE102019216229B4/en *Apparatus and method for controlling a robotic device*]\n
+M. Bürger, P. Schillinger, M. Guo. DE Patent DE102019216229B4 (B4).
 ~~~
