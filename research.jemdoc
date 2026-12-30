@@ -5,9 +5,10 @@
 
 == {{<span id="journal-papers">Journal Papers</span>}}
 ~~~
+. [papers/pdf/tang2026push.pdf *PushAround: Collaborative Path Clearing via Physics-Informed Hybrid Search*].\n Zili Tang, Zongyuan Li, Zishao Qiao, Meng Guo. IEEE Robotics and Automation Letters (*RA-L*), 2026. To appear. [papers/bibtex/tang2026push.txt \[Bibtex\]] [papers/pdf/tang2026push.pdf \[PDF\]] [videos/tang2026push.mp4 \[Video\]]\n
+*Selected for presentation at ICRA2027*
 . [https://ieeexplore.ieee.org/document/11851961 *Resilient Temporal Logic Task Planning for Resource-Constrained Multi-Robot Systems: A Hybrid Task Definition Paradigm*].\n
 Haopeng Wang, Yu Zhao, Meng Guo, Zhongkui Li. IEEE Transactions on Automation Science and Engineering (*TASE*), 2026. Early Access. [papers/bibtex/wang2026resilient.txt \[Bibtex\]]
-. [papers/pdf/tang2026push.pdf *PushAround: Collaborative Path Clearing via Physics-Informed Hybrid Search*].\n Zili Tang, Zongyuan Li, Zishao Qiao, Meng Guo. IEEE Robotics and Automation Letters (*RA-L*), 2026. To appear. [papers/bibtex/tang2026push.txt \[Bibtex\]] [papers/pdf/tang2026push.pdf \[PDF\]] [videos/tang2026push.mp4 \[Video\]]\n
 . [https://arxiv.org/abs/2608.16853 *FlexWorm: Primitive-augmented Hybrid Contact-motion Planning for Suction-based Multi-segment Deformable Robots*].\n Zili Tang, Tiecheng Guo, Qinyue Zhang, Meng Guo. IEEE Robotics and Automation Letters (*RA-L*), 2026. To appear. [papers/bibtex/tang2026flex.txt \[Bibtex\]] [https://arxiv.org/pdf/2608.16853 \[PDF\]] [videos/tang2026flex.mp4 \[Video\]]\n
 *Selected for presentation at ICRA2027*
 . [https://arxiv.org/abs/2607.01029 *AMBUSH: Collaborative Capture in Complex Environments with Neural Acceleration*].\n Junfeng Chen, YinHang Luo, Xinyi Wang, Junrui Li, Meng Guo. IEEE Transactions on Automation Science and Engineering (*TASE*), 2026. To appear. [papers/bibtex/chen2026ambush.txt \[Bibtex\]] [https://arxiv.org/pdf/2607.01029 \[PDF\]] [videos/chen2026ambush.mp4 \[Video\]]\n
@@ -85,7 +86,7 @@ Environment*]. \n Yuda Chen, Chenghan Wang, Meng Guo, Zhongkui Li. IEEE Robotics
 ~~~
 . *Task Recognition and Safety-Aware Planning for Long-Horizon Autonomous Surgery*.\n
 Fan Qiao, Yanran Wei, Meng Guo, Zhongkui Li. IEEE International Conference on Robotics and Biomimetics (*ROBIO*). Tengchong, China, 2026. [papers/bibtex/qiao2026task.txt \[Bibtex\]] [https://www.robio2026.org/ROBIO2026-Program.pdf\#page=29 \[Conference Program\]]\n
-*IEEE ROBIO 2026 大会最佳论文奖（全会唯一）*
+*IEEE ROBIO 2026 Best Paper Award (sole winner)*
 . [papers/pdf/guo2026action.pdf *Action ControlNet: A Lightweight Delay-Aware Adapter for Smooth Asynchronous Control in Vision-Language-Action Models*].\n
 Tiecheng Guo, Meng Guo. IEEE International Conference on Automation Science and Engineering (*CASE*). Shenyang, China, 2026. [papers/bibtex/guo2026action.txt \[Bibtex\]] [papers/pdf/guo2026action.pdf \[PDF\]]
 . [https://arxiv.org/pdf/2603.15108 *BodyGuards: Escorting by Multiple Robots in Unknown Environment under Limited Communication*].\n
